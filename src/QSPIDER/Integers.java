@@ -1,7 +1,5 @@
 package QSPIDER;
 
-import java.sql.SQLOutput;
-
 /*******************************************************
  Name: Jagrut
  Created on: 21-01-2026 / 07:56
@@ -14,8 +12,11 @@ public class Integers {
         float f1=10.0f;
         double d1=10.0;
 
-        System.out.println("double: "+Double.BYTES );
+        char section = 'A';
 
+        System.out.println("Integer: " + Integer.BYTES );
+
+        System.out.println(section);
 
     }
 }
